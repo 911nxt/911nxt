@@ -4,8 +4,8 @@
 Amman, Jordan
 
 [![GitHub](https://img.shields.io/badge/GitHub-911nxt-181717?logo=github&logoColor=white)](https://github.com/911nxt)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Add%20Profile%20URL-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE)
-[![Email](https://img.shields.io/badge/Email-araaed5%40gmail.com-EA4335?logo=gmail&logoColor=white)](mailto:araaed5@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-abdulrahman--r--alnammoura-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdulrahman-r-alnammoura/)
+[![Email](https://img.shields.io/badge/Email-abdulrahman.alnammoura%40gmail.com-EA4335?logo=gmail&logoColor=white)](mailto:abdulrahman.alnammoura@gmail.com)
 [![Location](https://img.shields.io/badge/Location-Amman%2C%20Jordan-0F766E)](#)
 
 ---
@@ -65,4 +65,4 @@ Amman, Jordan
 [![Followers](https://img.shields.io/github/followers/911nxt?label=Followers&style=social)](https://github.com/911nxt?tab=followers)
 [![Stars](https://img.shields.io/github/stars/911nxt?affiliations=OWNER&style=social)](https://github.com/911nxt?tab=repositories)
 
-> Always open to collaborating on AI engineering, agentic architectures, RAG evaluation, and LLM security. Reach out via [araaed5@gmail.com](mailto:araaed5@gmail.com).
+> Always open to collaborating on AI engineering, agentic architectures, RAG evaluation, and LLM security. Reach out via [abdulrahman.alnammoura@gmail.com](mailto:abdulrahman.alnammoura@gmail.com).
